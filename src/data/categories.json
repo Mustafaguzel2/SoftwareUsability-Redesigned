@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1",
+    "name": "Gitarlar",
+    "slug": "gitarlar",
+    "subCategories": [
+      { "id": "1-1", "name": "Klasik Gitarlar", "slug": "klasik-gitarlar" },
+      { "id": "1-2", "name": "Akustik Gitarlar", "slug": "akustik-gitarlar" },
+      { "id": "1-3", "name": "Elektro Gitarlar", "slug": "elektro-gitarlar" },
+      { "id": "1-4", "name": "Bas Gitarlar", "slug": "bas-gitarlar" }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Piyanolar",
+    "slug": "piyanolar",
+    "subCategories": [
+      { "id": "2-1", "name": "Dijital Piyanolar", "slug": "dijital-piyanolar" },
+      { "id": "2-2", "name": "Duvar Piyanoları", "slug": "duvar-piyanolari" },
+      { "id": "2-3", "name": "Kuyruklu Piyanolar", "slug": "kuyruklu-piyanolar" }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Davullar",
+    "slug": "davullar",
+    "subCategories": [
+      { "id": "3-1", "name": "Akustik Davullar", "slug": "akustik-davullar" },
+      { "id": "3-2", "name": "Elektronik Davullar", "slug": "elektronik-davullar" },
+      { "id": "3-3", "name": "Davul Aksesuarları", "slug": "davul-aksesuarlari" }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Viyolinler",
+    "slug": "viyolinler",
+    "subCategories": [
+      { "id": "4-1", "name": "Tam Boy Viyolinler", "slug": "tam-boy-viyolinler" },
+      { "id": "4-2", "name": "Yarım Boy Viyolinler", "slug": "yarim-boy-viyolinler" }
+    ]
+  }
+]
+
